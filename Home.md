@@ -15,3 +15,11 @@ Step-4 : Run the docker container using docker image
 
 Step-5 : Check in a browser or Postman tool
 `http://localhost:8080/api/values`
+
+To create a swarm cluster
+
+Step - 1 : Initialize the swarm mode
+`docker init swarm`
+
+Step - 2 : Run the swarm cluster
+`docker stack deploy --compose-file docker-stack.yml testapp`
